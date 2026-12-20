@@ -1,0 +1,70 @@
+{"id": "r01", "question": "How many payments do I have to make?", "expected": "how-it-works#splitting-a-purchase", "split": "tune"}
+{"id": "r02", "question": "how often do you take money from me", "expected": "how-it-works#splitting-a-purchase", "split": "tune"}
+{"id": "r03", "question": "Why is my first payment a few cents higher than the others?", "expected": "how-it-works#when-the-total-does-not-divide-by-four", "split": "tune"}
+{"id": "r04", "question": "is there any APR", "expected": "how-it-works#interest-and-fees", "split": "tune"}
+{"id": "r05", "question": "Does it cost extra to split my purchase?", "expected": "how-it-works#interest-and-fees", "split": "tune"}
+{"id": "r06", "question": "Can I pay the next one now instead of waiting?", "expected": "paying-early#pay-an-installment-before-its-due-date", "split": "tune"}
+{"id": "r07", "question": "I want to settle everything today", "expected": "paying-early#pay-off-the-whole-order", "split": "tune"}
+{"id": "r08", "question": "Can I skip to installment 4?", "expected": "paying-early#pay-off-the-whole-order", "split": "tune"}
+{"id": "r09", "question": "At what time will my card be charged?", "expected": "late-payments#what-happens-on-the-due-date", "split": "tune"}
+{"id": "r10", "question": "My bank rejected the charge, will you try again?", "expected": "late-payments#what-happens-on-the-due-date", "split": "tune"}
+{"id": "r11", "question": "How much is the penalty if I miss a payment?", "expected": "late-payments#late-fee", "split": "tune"}
+{"id": "r12", "question": "can the late fee grow every week", "expected": "late-payments#late-fee", "split": "tune"}
+{"id": "r13", "question": "I lost my job and won't have the money on Friday", "expected": "late-payments#if-you-can-t-pay", "split": "tune"}
+{"id": "r14", "question": "Can I postpone a payment?", "expected": "late-payments#if-you-can-t-pay", "split": "tune"}
+{"id": "r15", "question": "I owe an overdue installment, can I still buy shoes with Fourfold?", "expected": "late-payments#effect-on-new-purchases", "split": "tune"}
+{"id": "r16", "question": "Do you take Amex?", "expected": "payment-methods#accepted-cards", "split": "tune"}
+{"id": "r17", "question": "my vanilla gift card doesn't work", "expected": "payment-methods#accepted-cards", "split": "tune"}
+{"id": "r18", "question": "My card expired, how do I put in the new one?", "expected": "payment-methods#change-your-card", "split": "tune"}
+{"id": "r19", "question": "Why can't I delete my old card?", "expected": "payment-methods#remove-a-card", "split": "tune"}
+{"id": "r20", "question": "The jacket doesn't fit. Where do I send it back?", "expected": "refunds#returning-an-item", "split": "tune"}
+{"id": "r21", "question": "I returned half the order, what happens to my remaining installments?", "expected": "refunds#how-a-refund-is-paid-out", "split": "tune"}
+{"id": "r22", "question": "When will I see my money again after a return?", "expected": "refunds#how-long-a-refund-takes", "split": "tune"}
+{"id": "r23", "question": "I sent the item back but the store hasn't answered. Do I still have to pay?", "expected": "refunds#while-you-wait-for-the-store", "split": "tune"}
+{"id": "r24", "question": "Where can I see how much I'm allowed to spend?", "expected": "spending-limit#your-limit", "split": "tune"}
+{"id": "r25", "question": "Please raise my limit", "expected": "spending-limit#how-the-limit-changes", "split": "tune"}
+{"id": "r26", "question": "If I pay off $50, can I spend it again?", "expected": "spending-limit#paid-installments-free-up-room", "split": "tune"}
+{"id": "r27", "question": "Why did you refuse my order?", "expected": "declined#why-an-order-was-declined", "split": "tune"}
+{"id": "r28", "question": "It says too many attempts. How long do I wait?", "expected": "declined#what-to-do-next", "split": "tune"}
+{"id": "r29", "question": "Does being turned down hurt my score?", "expected": "declined#your-credit-score", "split": "tune"}
+{"id": "r30", "question": "Will opening an account show up at other banks?", "expected": "credit-check#when-you-sign-up", "split": "tune"}
+{"id": "r31", "question": "Do on-time payments build my credit history?", "expected": "credit-check#reporting-to-credit-bureaus", "split": "tune"}
+{"id": "r32", "question": "What happens if I never pay?", "expected": "credit-check#reporting-to-credit-bureaus", "split": "tune"}
+{"id": "r33", "question": "I'm 17, can I register?", "expected": "account#who-can-open-an-account", "split": "tune"}
+{"id": "r34", "question": "Do you operate in Germany?", "expected": "account#who-can-open-an-account", "split": "tune"}
+{"id": "r35", "question": "I got a new SIM with a different number", "expected": "account#change-your-phone-number", "split": "tune"}
+{"id": "r36", "question": "delete all my data and my profile", "expected": "account#close-your-account", "split": "tune"}
+{"id": "r37", "question": "Someone called and asked me for the 6 digit code", "expected": "security#signing-in", "split": "tune"}
+{"id": "r38", "question": "There's an order on my account I never made", "expected": "security#a-purchase-you-don-t-recognize", "split": "tune"}
+{"id": "r39", "question": "I got a weird text with a link claiming to be you", "expected": "security#suspicious-messages", "split": "tune"}
+{"id": "r40", "question": "As a shop owner, when does the money reach me?", "expected": "merchants#when-stores-are-paid", "split": "tune"}
+{"id": "r41", "question": "What percentage do you keep from a sale?", "expected": "merchants#store-fee", "split": "tune"}
+{"id": "r42", "question": "Can my shop charge in euros?", "expected": "merchants#currencies", "split": "tune"}
+{"id": "r43", "question": "Which notifications does my backend get?", "expected": "webhooks#events", "split": "tune"}
+{"id": "r44", "question": "How do I verify that a request really came from you?", "expected": "webhooks#checking-the-signature", "split": "tune"}
+{"id": "r45", "question": "Our server was down for an hour, did we lose the events?", "expected": "webhooks#failed-deliveries", "split": "tune"}
+{"id": "r46", "question": "We processed the same payment notification two times", "expected": "webhooks#the-same-event-twice", "split": "tune"}
+{"id": "t01", "question": "How long until my order is fully paid off?", "expected": "how-it-works#splitting-a-purchase", "split": "test"}
+{"id": "t02", "question": "Do you charge interest?", "expected": "how-it-works#interest-and-fees", "split": "test"}
+{"id": "t03", "question": "If I pay ahead, do my other dates move?", "expected": "paying-early#pay-an-installment-before-its-due-date", "split": "test"}
+{"id": "t04", "question": "What if there isn't enough money on my card on the due date?", "expected": "late-payments#what-happens-on-the-due-date", "split": "test"}
+{"id": "t05", "question": "I was charged 5 dollars extra, why?", "expected": "late-payments#late-fee", "split": "test"}
+{"id": "t06", "question": "Could I get two more weeks for my next payment?", "expected": "late-payments#if-you-can-t-pay", "split": "test"}
+{"id": "t07", "question": "Can I use my Mastercard debit card?", "expected": "payment-methods#accepted-cards", "split": "test"}
+{"id": "t08", "question": "I want my open order to be charged to a different card", "expected": "payment-methods#change-your-card", "split": "test"}
+{"id": "t09", "question": "Does Fourfold take back broken products?", "expected": "refunds#returning-an-item", "split": "test"}
+{"id": "t10", "question": "How many days does it take to get a refund?", "expected": "refunds#how-long-a-refund-takes", "split": "test"}
+{"id": "t11", "question": "My return is on its way back, should I keep paying?", "expected": "refunds#while-you-wait-for-the-store", "split": "test"}
+{"id": "t12", "question": "Why did my limit get lower?", "expected": "spending-limit#how-the-limit-changes", "split": "test"}
+{"id": "t13", "question": "What is the maximum I can owe?", "expected": "spending-limit#your-limit", "split": "test"}
+{"id": "t14", "question": "My purchase was rejected at checkout", "expected": "declined#why-an-order-was-declined", "split": "test"}
+{"id": "t15", "question": "Is the check at registration a hard inquiry?", "expected": "credit-check#when-you-sign-up", "split": "test"}
+{"id": "t16", "question": "Could an unpaid order end up with debt collectors?", "expected": "credit-check#reporting-to-credit-bureaus", "split": "test"}
+{"id": "t17", "question": "I live in Toronto, can I sign up?", "expected": "account#who-can-open-an-account", "split": "test"}
+{"id": "t18", "question": "How do I cancel my membership?", "expected": "account#close-your-account", "split": "test"}
+{"id": "t19", "question": "Is it safe to tell support my login code?", "expected": "security#signing-in", "split": "test"}
+{"id": "t20", "question": "Somebody hacked me and bought a TV", "expected": "security#a-purchase-you-don-t-recognize", "split": "test"}
+{"id": "t21", "question": "Does my store lose money if the buyer stops paying?", "expected": "merchants#when-stores-are-paid", "split": "test"}
+{"id": "t22", "question": "What does it cost my store to offer Fourfold?", "expected": "merchants#store-fee", "split": "test"}
+{"id": "t23", "question": "How is the HMAC computed?", "expected": "webhooks#checking-the-signature", "split": "test"}
+{"id": "t24", "question": "How often do you retry when my endpoint returns 500?", "expected": "webhooks#failed-deliveries", "split": "test"}
